@@ -2,7 +2,7 @@
 
 **Technical Architect · Senior Backend Engineer**
 
-Da Nang, Vietnam · 8+ years building distributed systems
+Da Nang, Vietnam · 10 years in software
 
 I work on backend architecture, data engineering, and Infrastructure as Code, with a focus on high-load systems and clear boundaries between business logic and infrastructure. I studied at Da Nang University of Science and Technology.
 
